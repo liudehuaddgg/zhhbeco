@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中煌环保科技有限公司 - 中国以废治废的大生态链缔造者</title>
+    <meta name="description" content="中煌环保科技有限公司专注于有机固废资源化处置、污泥制备活性炭业务，是一家集设计、研发、投资建设、项目运营于一体的创新型环保高科技企业。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- 导航栏 -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="logo">
+                <div class="logo-wrapper">
+                    <img src="images/logo.jpg" alt="中煌环保" class="logo-img">
+                </div>
+                <div class="logo-text">
+                    <span class="logo-cn">中煌环保</span>
+                    <span class="logo-en">ZHONGHUANG ECO</span>
+                </div>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#services">核心业务</a></li>
+                <li><a href="#about">关于我们</a></li>
+                <li><a href="#news">企业资讯</a></li>
+                <li><a href="#partners">合作伙伴</a></li>
+                <li><a href="#contact" class="nav-btn">联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero" class="hero-section">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('images/banner1.jpg');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="hero-tag reveal">INNOVATIVE ECO-TECH</div>
+                    <h1 class="hero-slogan reveal">中国以废治废的<br>大生态链缔造者</h1>
+                    <p class="hero-desc reveal">中煌环保积极响应国家号召，顺应环境保护发展大趋势，努力打造全生态化绿色环境修复企业的行业标杆</p>
+                    <div class="hero-actions reveal">
+                        <a href="#services" class="btn btn-glow">探索核心业务</a>
+                        <a href="#about" class="btn btn-ghost">了解更多</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('images/banner2.jpg');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="hero-tag reveal">GREEN ENVIRONMENT</div>
+                    <h1 class="hero-slogan reveal">创造绿色清新环境<br>为健康保驾护航</h1>
+                    <p class="hero-desc reveal">践行习主席提出的"绿水青山就是金山银山"的环保战略理念，做中国以废治废的大生态链缔造者</p>
+                    <div class="hero-actions reveal">
+                        <a href="#services" class="btn btn-glow">探索核心业务</a>
+                        <a href="#about" class="btn btn-ghost">了解更多</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-dots"><span class="dot active" data-slide="0"></span><span class="dot" data-slide="1"></span></div>
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- 数据条 -->
+    <section id="data" class="data-bar">
+        <div class="data-inner">
+            <div class="data-item reveal">
+                <div class="data-num">13<span>万吨</span></div>
+                <div class="data-label">百吨生产线年实现碳减排</div>
+            </div>
+            <div class="data-divider"></div>
+            <div class="data-item reveal">
+                <div class="data-num">5.3<span>万吨</span></div>
+                <div class="data-label">相当于减少使用标煤</div>
+            </div>
+            <div class="data-divider"></div>
+            <div class="data-item reveal">
+                <div class="data-num">710<span>万棵</span></div>
+                <div class="data-label">相当于种植乔木</div>
+            </div>
+            <div class="data-divider"></div>
+            <div class="data-item reveal">
+                <div class="data-num">43147<span>万度</span></div>
+                <div class="data-label">相当于减少电量</div>
+            </div>
+            <div class="data-divider"></div>
+            <div class="data-item reveal">
+                <div class="data-num">3180<span>万方</span></div>
+                <div class="data-label">相当于减少天然气</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心业务 -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">CORE BUSINESS</div>
+                <h2 class="section-title">核心业务</h2>
+                <p class="section-desc">依托自主研发的污泥热解活化技术，实现有机固废从"废弃物"到"高价值资源"的转化</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <img src="images/bus1.png" alt="" class="icon-default">
+                        <img src="images/bus1a.png" alt="" class="icon-hover">
+                    </div>
+                    <h3>市政污泥处理</h3>
+                    <p>利用热解活化技术，资源化处置市政污泥，将其制备成污泥基活性炭，可作为吸附性材料应用于污水处理、烟气吸附等领域</p>
+                    <div class="card-arrow">&rarr;</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <img src="images/bus2.png" alt="" class="icon-default">
+                        <img src="images/bus2a.png" alt="" class="icon-hover">
+                    </div>
+                    <h3>工业污泥处理</h3>
+                    <p>纺织、印染、造纸、化工、电镀等行业产生的工业污泥可通过热解活化技术实现无害化和资源化处置</p>
+                    <div class="card-arrow">&rarr;</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <img src="images/bus3.png" alt="" class="icon-default">
+                        <img src="images/bus3a.png" alt="" class="icon-hover">
+                    </div>
+                    <h3>有机固废处理</h3>
+                    <p>可将农业秸秆、水体蓝藻、餐厨垃圾、禽畜粪便、果胶果渣等有机固废进行综合性资源化处置</p>
+                    <div class="card-arrow">&rarr;</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <img src="images/bus4.png" alt="" class="icon-default">
+                        <img src="images/bus4a.png" alt="" class="icon-hover">
+                    </div>
+                    <h3>废旧活性炭资源化利用</h3>
+                    <p>创造性利用活化技术应用于活性炭复性领域，在无害化解决固废问题的同时实现废旧活性炭重复利用</p>
+                    <div class="card-arrow">&rarr;</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="section section-dark">
+        <div class="container">
+            <div class="about-layout">
+                <div class="about-visual reveal">
+                    <div class="about-img-main">
+                        <img src="images/about1.jpg" alt="中煌环保" class="active">
+                        <img src="images/about2.jpg" alt="中煌环保">
+                        <img src="images/about3.jpg" alt="中煌环保">
+                    </div>
+                    <div class="about-img-nav">
+                        <span class="img-dot active" data-i="0"></span>
+                        <span class="img-dot" data-i="1"></span>
+                        <span class="img-dot" data-i="2"></span>
+                    </div>
+                    <div class="about-badge">
+                        <div class="badge-num">20+</div>
+                        <div class="badge-text">自主知识产权</div>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <div class="section-label">ABOUT US</div>
+                    <h2 class="section-title left">关于中煌环保</h2>
+                    <p class="about-lead">中煌环保科技有限公司成立于<strong>2018年</strong>，注册资本<strong>1亿元</strong>，总部位于安徽省合肥市。由安徽省政府在第二届上海进博会上签约引进。</p>
+                    <p>公司主要从事有机固体废弃物的资源化处置利用及污泥制备活性炭业务，是一家集设计、研发、投资建设、项目运营于一体的创新型环保高科技企业。自主研发的"污泥及其它有机固废热解活化技术"，通过了国内外科技查新认定，技术处于全球领先水平。</p>
+                    <div class="about-features">
+                        <div class="feature"><span class="feature-dot"></span> 入选"一带一路"生态环境治理推荐项目</div>
+                        <div class="feature"><span class="feature-dot"></span> 2023年全省节能环保"五个一百"推介目录</div>
+                        <div class="feature"><span class="feature-dot"></span> 国家级科技型中小企业 / 高新技术企业</div>
+                    </div>
+                    <a href="#" class="btn btn-outline">查看详情</a>
+                </div>
+            </div>
+
+            <!-- 企业文化 -->
+            <div class="culture-row reveal">
+                <div class="culture-card">
+                    <div class="culture-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20M2 12h20"/></svg></div>
+                    <h3>企业愿景</h3>
+                    <p>打造全生态化绿色环境修复企业的行业标杆，做中国以废治废的大生态链缔造者</p>
+                </div>
+                <div class="culture-card">
+                    <div class="culture-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
+                    <h3>企业使命</h3>
+                    <p>利用污泥热解活化制备活性炭、土壤修复、水生态修复治理等自主研发技术，为人类营造青山绿水的优良自然生存环境</p>
+                </div>
+                <div class="culture-card">
+                    <div class="culture-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15 9 22 9 17 14 18.5 21 12 17 5.5 21 7 14 2 9 9 9"/></svg></div>
+                    <h3>企业精神</h3>
+                    <p class="spirit-text">专业 <span class="dot-sep"></span> 热诚 <span class="dot-sep"></span> 务实 <span class="dot-sep"></span> 高效</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 视频区块 -->
+    <section id="video" class="video-section">
+        <div class="video-wrap" style="background-image: url('images/banner1.jpg');">
+            <div class="video-overlay"></div>
+            <button class="video-play-btn" id="videoPlayBtn">
+                <div class="play-ring"></div>
+                <div class="play-triangle"></div>
+            </button>
+            <video id="promoVideo" class="video-player" preload="none">
+                <source src="video/promo.mp4" type="video/mp4">
+            </video>
+            <p class="video-caption">中国以废治废的大生态链缔造者</p>
+        </div>
+    </section>
+
+    <!-- 企业资讯 -->
+    <section id="news" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">NEWS</div>
+                <h2 class="section-title">企业资讯</h2>
+                <p class="section-desc">了解中煌环保最新动态，洞察环保行业前沿趋势</p>
+            </div>
+            <div class="news-grid">
+                <div class="news-card reveal">
+                    <div class="news-img"><img src="images/news1.jpg" alt=""><div class="news-date"><b>13</b><span>2026.05</span></div></div>
+                    <div class="news-body"><h3>深化产业交流 | 辽宁省环保产业代表团莅临中煌环保考察调研</h3><p>为进一步深化皖辽两省环保产业互联互通、拓宽合作渠道，辽宁省环保产业代表团莅临中煌环保考察交流。</p><a href="#" class="news-link">阅读全文</a></div>
+                </div>
+                <div class="news-card reveal">
+                    <div class="news-img"><img src="images/news2.jpg" alt=""><div class="news-date"><b>24</b><span>2025.12</span></div></div>
+                    <div class="news-body"><h3>中煌环保成功荣获"安徽省大数据企业"称号</h3><p>安徽省数据资源管理局公布了2025年度安徽省大数据企业名单，中煌环保成功入选。</p><a href="#" class="news-link">阅读全文</a></div>
+                </div>
+                <div class="news-card reveal">
+                    <div class="news-img"><img src="images/news3.jpg" alt=""><div class="news-date"><b>24</b><span>2025.12</span></div></div>
+                    <div class="news-body"><h3>中煌环保成功入选2025年度安徽省专精特新中小企业</h3><p>安徽省工业和信息化厅公布了2025年度安徽省专精特新中小企业公示名单，中煌环保成功入选。</p><a href="#" class="news-link">阅读全文</a></div>
+                </div>
+                <div class="news-card reveal">
+                    <div class="news-img"><img src="images/news4.jpg" alt=""><div class="news-date"><b>15</b><span>2025.12</span></div></div>
+                    <div class="news-body"><h3>校企合作 | 中煌环保与安徽建筑大学举行就业实习基地签约</h3><p>安徽建筑大学环能学院党委书记戴前宏带队到访，双方共同举行大学生就业实习基地签约授牌仪式。</p><a href="#" class="news-link">阅读全文</a></div>
+                </div>
+                <div class="news-card reveal">
+                    <div class="news-img"><img src="images/news5.jpg" alt=""><div class="news-date"><b>11</b><span>2025.11</span></div></div>
+                    <div class="news-body"><h3>三方聚力！中煌环保与周万辉市长一行共商水环境与污泥处置</h3><p>中煌环保董事长李刚与三川德青共同接待高安市委副书记、市长周万辉一行到访，共商绿色发展。</p><a href="#" class="news-link">阅读全文</a></div>
+                </div>
+                <div class="news-card reveal">
+                    <div class="news-img"><img src="images/news6.jpg" alt=""><div class="news-date"><b>25</b><span>2025.09</span></div></div>
+                    <div class="news-body"><h3>热烈庆祝中煌环保获"大数据企业"荣誉认定</h3><p>合肥市数据资源管理局公布了2025年度合肥市大数据企业名单，中煌环保成功获批。</p><a href="#" class="news-link">阅读全文</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 合作伙伴 -->
+    <section id="partners" class="section section-dark">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">PARTNERS</div>
+                <h2 class="section-title">合作伙伴</h2>
+            </div>
+            <div class="partners-scroll reveal">
+                <div class="partners-track">
+                    <div class="partner-item"><img src="images/partner1.png" alt=""></div>
+                    <div class="partner-item"><img src="images/partner2.png" alt=""></div>
+                    <div class="partner-item"><img src="images/partner3.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner4.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner5.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner6.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner7.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner8.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner9.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner10.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner11.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner12.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner13.png" alt=""></div>
+                    <div class="partner-item"><img src="images/partner14.jpg" alt=""></div>
+                    <div class="partner-item"><img src="images/partner15.png" alt=""></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 荣誉 -->
+    <section id="honors" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">HONORS</div>
+                <h2 class="section-title">荣誉资质</h2>
+            </div>
+            <div class="honors-grid">
+                <div class="honor-item reveal"><div class="honor-line"></div><h3>国家级科技型中小企业</h3></div>
+                <div class="honor-item reveal"><div class="honor-line"></div><h3>高新技术企业</h3></div>
+                <div class="honor-item reveal"><div class="honor-line"></div><h3>安徽省创新型中小企业</h3></div>
+                <div class="honor-item reveal"><div class="honor-line"></div><h3>安徽省专精特新中小企业</h3></div>
+                <div class="honor-item reveal"><div class="honor-line"></div><h3>安徽省大数据企业</h3></div>
+                <div class="honor-item reveal"><div class="honor-line"></div><h3>合肥市大数据企业</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="section section-dark">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">CONTACT</div>
+                <h2 class="section-title">联系我们</h2>
+            </div>
+            <div class="contact-layout reveal">
+                <div class="contact-left">
+                    <div class="contact-card">
+                        <div class="cc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7a2 2 0 0 1 1.72 2.05z"/></svg></div>
+                        <div><h4>客服热线</h4><p>400-608-2119</p></div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="cc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                        <div><h4>电子邮箱</h4><p>ahzh12345@sina.com</p></div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="cc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                        <div><h4>公司地址</h4><p>安徽省合肥市繁华大道与创新大道交口<br>立恒·工业广场一期D1-14F</p></div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="cc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 12 8v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></div>
+                        <div><h4>官方微博</h4><p>zhhb1888@sina.com</p></div>
+                    </div>
+                    <div class="qrcode-wrap">
+                        <img src="images/qrcode.png" alt="微信公众号">
+                        <span>扫码关注微信公众号</span>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <h3>给我们留言</h3>
+                    <p class="form-subtitle">留下您的信息，我们将尽快与您取得联系</p>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group"><label>姓名 *</label><input type="text" required placeholder="请输入姓名"></div>
+                            <div class="form-group"><label>电话 *</label><input type="tel" required placeholder="请输入电话"></div>
+                        </div>
+                        <div class="form-group"><label>邮箱 *</label><input type="email" required placeholder="请输入邮箱"></div>
+                        <div class="form-group"><label>留言 *</label><textarea rows="4" required placeholder="请输入留言内容"></textarea></div>
+                        <button type="submit" class="btn btn-glow btn-block">提交留言</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo-wrap">
+                        <img src="images/logo.jpg" alt="中煌环保" class="footer-logo-img">
+                        <div class="logo-text">
+                            <span class="logo-cn">中煌环保</span>
+                            <span class="logo-en">ZHONGHUANG ECO</span>
+                        </div>
+                    </div>
+                    <p>中国以废治废的大生态链缔造者</p>
+                </div>
+                <div class="footer-nav">
+                    <div class="fn-col">
+                        <h5>快速导航</h5>
+                        <a href="#hero">首页</a><a href="#about">关于我们</a><a href="#services">核心业务</a><a href="#news">企业资讯</a>
+                    </div>
+                    <div class="fn-col">
+                        <h5>核心业务</h5>
+                        <a href="#services">市政污泥处理</a><a href="#services">工业污泥处理</a><a href="#services">有机固废处理</a><a href="#services">活性炭资源化</a>
+                    </div>
+                    <div class="fn-col">
+                        <h5>联系方式</h5>
+                        <span>400-608-2119</span><span>ahzh12345@sina.com</span><span>安徽省合肥市</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2018-2026 中煌环保科技有限公司 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="回到顶部">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
